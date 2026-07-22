@@ -1,0 +1,7 @@
+build/
+devel/
+install/
+.catkin_tools/
+.vscode/
+*.log
+.DS_Store

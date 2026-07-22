@@ -1,0 +1,27 @@
+Scanning dependencies of target qpoasesdownload-populate
+[ 11%] Creating directories for 'qpoasesdownload-populate'
+[ 22%] Performing download step (git clone) for 'qpoasesdownload-populate'
+正克隆到 'download'...
+fatal: 无法访问 'https://github.com/coin-or/qpOASES/'：GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+正克隆到 'download'...
+fatal: 无法访问 'https://github.com/coin-or/qpOASES/'：GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+正克隆到 'download'...
+fatal: 无法访问 'https://github.com/coin-or/qpOASES/'：Failed to connect to github.com port 443: 连接超时
+[36m--[0m Had to git clone more than once:
+          3 times.
+[31m[1mCMake Error[0m at /home/windky/ocs2_ws/src/Quadruped-NMPC-DCBF-Duality/legged_control/qpoases_catkin/_deps/qpoasesdownload-subbuild/qpoasesdownload-populate-prefix/tmp/qpoasesdownload-populate-gitclone.cmake:31 (message):
+  Failed to clone repository: 'https://github.com/coin-or/qpOASES'
+
+
+make[2]: *** [CMakeFiles/qpoasesdownload-populate.dir/build.make:92：qpoasesdownload-populate-prefix/src/qpoasesdownload-populate-stamp/qpoasesdownload-populate-download] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:76：CMakeFiles/qpoasesdownload-populate.dir/all] 错误 2
+make: *** [Makefile:84：all] 错误 2
+
+[31m[1mCMake Error[0m at /usr/share/cmake-3.16/Modules/FetchContent.cmake:915 (message):
+  Build step for qpoasesdownload failed: 2
+[36mCall Stack (most recent call first):[0m
+  /usr/share/cmake-3.16/Modules/FetchContent.cmake:1006 (__FetchContent_directPopulate)
+  /usr/share/cmake-3.16/Modules/FetchContent.cmake:1047 (FetchContent_Populate)
+  CMakeLists.txt:35 (FetchContent_MakeAvailable)
+
+
